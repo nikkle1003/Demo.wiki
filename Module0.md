@@ -15,6 +15,10 @@ https://clck.ru/3Mnhvo
 
 https://github.com/4bobus/laba  
 
+Еще чья-то лаба:
+
+https://github.com/LaTTer-122/Dem/wiki/bleb
+
 Пример готового отчета:  
 
 https://github.com/4bobus/laba/blob/main/%D0%9E%D1%82%D1%87%D0%B5%D1%82.docx
